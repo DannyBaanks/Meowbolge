@@ -15,5 +15,5 @@
 
 [exceptions]
 documented_local_evidence = [
-  ".repo-engine-exceptions.toml:c:\\development\\isyco",
-  "meowbolge.py:c:\\development\\isyco",]
+  '.repo-engine-exceptions.toml:c:\development\isyco',
+  'meowbolge.py:c:\development\isyco',]
